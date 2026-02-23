@@ -14,21 +14,6 @@
 	"license": "CC0-1.0",
 	"icon": "assets/za-mega-ability-patch/icon.png",
 	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"com.dawsonmatthews.zamega_ability_patch.ZAMegaAbilityPatch"
-		],
-		"client": [
-			"com.dawsonmatthews.zamega_ability_patch.ZAMegaAbilityPatchClient"
-		]
-	},
-	"mixins": [
-		"za-mega-ability-patch.mixins.json",
-		{
-			"config": "za-mega-ability-patch.client.mixins.json",
-			"environment": "client"
-		}
-	],
 	"depends": {
 		"fabricloader": ">=0.18.4",
 		"minecraft": "~1.21.1",
