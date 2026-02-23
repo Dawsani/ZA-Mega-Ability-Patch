@@ -1,0 +1,188 @@
+{
+    "target": "cobblemon:tatsugiri",
+    "implemented": true,
+    "evolutions": [],
+    "moves": [
+        "1:watergun",
+        "1:splash",
+        "6:harden",
+        "12:helpinghand",
+        "17:waterpulse",
+        "23:soak",
+        "28:taunt",
+        "34:memento",
+        "39:muddywater",
+        "43:nastyplot",
+        "47:mirrorcoat",
+        "52:dragonpulse",
+        "egg:batonpass",
+        "egg:counter",
+        "egg:rapidspin",
+        "tm:batonpass",
+        "tm:chillingwater",
+        "tm:dracometeor",
+        "tm:dragoncheer",
+        "tm:dragondance",
+        "tm:dragonpulse",
+        "tm:endure",
+        "tm:facade",
+        "tm:gigaimpact",
+        "tm:helpinghand",
+        "tm:hydropump",
+        "tm:hyperbeam",
+        "tm:icywind",
+        "tm:lunge",
+        "tm:muddywater",
+        "tm:nastyplot",
+        "tm:outrage",
+        "tm:protect",
+        "tm:raindance",
+        "tm:rest",
+        "tm:sleeptalk",
+        "tm:substitute",
+        "tm:surf",
+        "tm:takedown",
+        "tm:taunt",
+        "tm:terablast",
+        "tm:waterpulse",
+        "tm:whirlpool",
+        "tm:dragonrush",
+        "tm:mudshot",
+        "tm:razorwind",
+        "tm:flipturn",
+        "tm:icebeam",
+        "tm:darkpulse",
+        "tm:ancientpower",
+        "tm:tripleaxel",
+        "tm:scald",
+        "tutor:dragonrush",
+        "tutor:mudshot",
+        "tutor:razorwind",
+        "tutor:flipturn",
+        "tutor:icebeam",
+        "tutor:darkpulse",
+        "tutor:ancientpower",
+        "tutor:tripleaxel",
+        "tutor:scald",
+        "tutor:dracometeor",
+        "tutor:dragonpulse",
+        "tutor:gigaimpact",
+        "tutor:helpinghand",
+        "tutor:hyperbeam",
+        "tutor:icywind",
+        "tutor:outrage",
+        "tutor:rest",
+        "tutor:sleeptalk",
+        "tutor:waterpulse"
+    ],
+    "features": [
+        "mega_evolution"
+    ],
+    "forms": [
+        {
+            "name": "Mega",
+            "pokedex": [
+                "cobblemon.species.tatsugiri-curly-mega.desc"
+            ],
+            "abilities": [
+                "drizzle",
+                "h:drizzle"
+            ],
+            "labels": [
+                "gen9",
+                "mega"
+            ],
+            "aspects": [
+                "mega",
+                "tatsugiri-texture-curly"
+            ],
+            "battleOnly": true,
+            "baseStats": {
+                "hp": 68,
+                "attack": 65,
+                "defence": 90,
+                "special_attack": 135,
+                "special_defence": 125,
+                "speed": 92
+            },
+            "baseScale": 0.8,
+            "hitbox": {
+                "width": 2.5,
+                "height": 1.6,
+                "fixed": false
+            },
+            "height": 6,
+            "weight": 240
+        },
+        {
+            "name": "MegaS",
+            "pokedex": [
+                "cobblemon.species.tatsugiri-stretchy-mega.desc"
+            ],
+            "abilities": [
+                "drizzle",
+                "h:drizzle"
+            ],
+            "labels": [
+                "gen9",
+                "mega"
+            ],
+            "aspects": [
+                "mega",
+                "tatsugiri-texture-stretchy"
+            ],
+            "battleOnly": true,
+            "baseStats": {
+                "hp": 68,
+                "attack": 65,
+                "defence": 90,
+                "special_attack": 135,
+                "special_defence": 125,
+                "speed": 92
+            },
+            "baseScale": 0.8,
+            "hitbox": {
+                "width": 2.5,
+                "height": 1.6,
+                "fixed": false
+            },
+            "height": 6,
+            "weight": 240
+        },
+        {
+            "name": "MegaD",
+            "pokedex": [
+                "cobblemon.species.tatsugiri-droopy-mega.desc"
+            ],
+            "abilities": [
+                "drizzle",
+                "h:drizzle"
+            ],
+            "labels": [
+                "gen9",
+                "mega"
+            ],
+            "aspects": [
+                "mega",
+                "tatsugiri-texture-droopy"
+            ],
+            "battleOnly": true,
+            "baseStats": {
+                "hp": 68,
+                "attack": 65,
+                "defence": 90,
+                "special_attack": 135,
+                "special_defence": 125,
+                "speed": 92
+            },
+            "baseScale": 0.8,
+            "hitbox": {
+                "width": 2.5,
+                "height": 1.6,
+                "fixed": false
+            },
+            "height": 6,
+            "weight": 240
+        }
+    ]
+}

@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "za-mega-ability-patch",
+	"version": "${version}",
+	"name": "ZA Mega Ability Patch",
+	"description": "This mod changes the abilities of some of the species added by ZA Mega to match their ZA-OU abilities from Pokemon Showdown.",
+	"authors": [
+		"Dawson Matthews"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/Dawsani/ZA-Mega-Ability-Patch"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/za-mega-ability-patch/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.dawsonmatthews.zamega_ability_patch.ZAMegaAbilityPatch"
+		],
+		"client": [
+			"com.dawsonmatthews.zamega_ability_patch.ZAMegaAbilityPatchClient"
+		]
+	},
+	"mixins": [
+		"za-mega-ability-patch.mixins.json",
+		{
+			"config": "za-mega-ability-patch.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"zamega": "*"
+	}
+}
